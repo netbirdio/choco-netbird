@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$version = '0.84.1'
+$version = '0.85.0'
 $url64 = "https://github.com/netbirdio/netbird/releases/download/v${version}/netbird_installer_${version}_windows_amd64.msi"
 
 $packageArgs = @{
@@ -11,7 +11,7 @@ $packageArgs = @{
 
   softwareName = 'NetBird*'
 
-  checksum64 = '907ffe976c2be350b814de1df9f5aea5039d97aeaed1ce3a7c6e2786c2cce7e8'
+  checksum64 = 'c42e765c1f7531a0087a64be2238fd63274b8781dc6dc42166f2b1f3060bd1b3'
   checksumType64 = 'sha256'
 
   silentArgs = "/qn"
